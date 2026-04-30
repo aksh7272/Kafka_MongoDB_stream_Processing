@@ -1,1 +1,1 @@
-# Kafka_MongoDB_stream_Processing
+# Mcdonalds_Kafka_Stream_Processing
